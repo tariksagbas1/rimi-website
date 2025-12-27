@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support - RiMi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+            color: #ffffff;
+            line-height: 1.7;
+            padding: 20px;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 107, 53, 0.03) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(255, 204, 0, 0.03) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 50px 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(255, 107, 53, 0.2);
+        }
+
+        h1 {
+            background: linear-gradient(135deg, #ff6b35, #f7931e, #ffcc00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: clamp(2rem, 5vw, 2.8rem);
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .page-title {
+            background: linear-gradient(135deg, #ff6b35, #f7931e, #ffcc00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            font-weight: 600;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 12px;
+            padding: 30px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255, 107, 53, 0.1);
+            transition: all 0.3s ease;
+            text-align: center;
+        }
+
+        .section:hover {
+            background: rgba(255, 255, 255, 0.03);
+            border-color: rgba(255, 107, 53, 0.2);
+            transform: translateY(-2px);
+        }
+
+        p {
+            margin-bottom: 20px;
+            color: rgba(224, 224, 224, 0.9);
+            font-size: clamp(0.95rem, 2vw, 1.05rem);
+        }
+
+        .email-link {
+            color: #ff6b35;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s ease;
+            font-size: 1.1rem;
+        }
+
+        .email-link:hover {
+            color: #ff7b45;
+            text-decoration: underline;
+        }
+
+        .nav-link {
+            display: inline-block;
+            margin-top: 30px;
+            padding: 14px 28px;
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.2);
+        }
+
+        .nav-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.3);
+            background: linear-gradient(135deg, #ff7b45, #ff9d2e);
+        }
+
+        .nav-container {
+            text-align: center;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            .section {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>RiMi</h1>
+            <div class="page-title">Support</div>
+        </div>
+
+        <div class="section">
+            <p>Need help? We're here for you.</p>
+            <p>For any questions, issues, or feedback, please contact us at:</p>
+            <p style="margin-top: 20px;">
+                <a href="mailto:rimi.supp@gmail.com" class="email-link">rimi.supp@gmail.com</a>
+            </p>
+        </div>
+
+        <div class="nav-container">
+            <a href="index.html" class="nav-link">Back to Home</a>
+        </div>
+    </div>
+</body>
+</html>
+

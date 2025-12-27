@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Use - RiMi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+            color: #ffffff;
+            line-height: 1.7;
+            padding: 20px;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 107, 53, 0.03) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(255, 204, 0, 0.03) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 50px 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(255, 107, 53, 0.2);
+        }
+
+        h1 {
+            background: linear-gradient(135deg, #ff6b35, #f7931e, #ffcc00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: clamp(2rem, 5vw, 2.8rem);
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .page-title {
+            background: linear-gradient(135deg, #ff6b35, #f7931e, #ffcc00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            font-weight: 600;
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: clamp(1.3rem, 3vw, 1.6rem);
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgba(255, 107, 53, 0.4);
+            font-weight: 600;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, #ff6b35, #f7931e);
+        }
+
+        h3 {
+            color: #ffffff;
+            font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+            margin-top: 25px;
+            margin-bottom: 12px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        p {
+            margin-bottom: 18px;
+            color: rgba(224, 224, 224, 0.9);
+            font-size: clamp(0.95rem, 2vw, 1.05rem);
+        }
+
+        ul {
+            margin-left: 24px;
+            margin-bottom: 20px;
+            color: rgba(224, 224, 224, 0.9);
+        }
+
+        li {
+            margin-bottom: 12px;
+            line-height: 1.8;
+            position: relative;
+            padding-left: 8px;
+        }
+
+        li::marker {
+            color: #ff6b35;
+        }
+
+        strong {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .last-updated {
+            text-align: center;
+            color: rgba(136, 136, 136, 0.8);
+            font-size: 0.9rem;
+            margin-bottom: 40px;
+            padding: 12px 20px;
+            background: rgba(255, 107, 53, 0.1);
+            border-radius: 8px;
+            display: inline-block;
+            border: 1px solid rgba(255, 107, 53, 0.2);
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255, 107, 53, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .section:hover {
+            background: rgba(255, 255, 255, 0.03);
+            border-color: rgba(255, 107, 53, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .nav-link {
+            display: inline-block;
+            margin-top: 50px;
+            padding: 14px 28px;
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.2);
+        }
+
+        .nav-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.3);
+            background: linear-gradient(135deg, #ff7b45, #ff9d2e);
+        }
+
+        .nav-container {
+            text-align: center;
+        }
+
+        .email-link {
+            color: #ff6b35;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .email-link:hover {
+            color: #ff7b45;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            .section {
+                padding: 20px;
+            }
+
+            ul {
+                margin-left: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>RiMi</h1>
+            <div class="page-title">Terms of Use</div>
+        </div>
+        
+        <p class="last-updated">Last Updated: <span id="date"></span></p>
+
+        <div class="section">
+            <h2>Agreement to Terms</h2>
+            <p>By accessing or using the RiMi mobile application ("the App"), you agree to be bound by these Terms of Use. If you do not agree to these terms, please do not use the App.</p>
+        </div>
+
+        <div class="section">
+            <h2>Description of Service</h2>
+            <p>RiMi is a digital loyalty stamp collecting application that allows customers to collect stamps and redeem rewards, and enables restaurant owners to create and manage loyalty card programs.</p>
+        </div>
+
+        <div class="section">
+            <h2>User Accounts</h2>
+            <h3>Restaurant Owners</h3>
+            <ul>
+                <li>You are responsible for maintaining the confidentiality of your account credentials</li>
+                <li>You are responsible for all activities that occur under your account</li>
+                <li>You must provide accurate and complete information when creating an account</li>
+                <li>You must notify us immediately of any unauthorized use of your account</li>
+            </ul>
+
+            <h3>Customers</h3>
+            <p>Customers may use the App without creating an account. Your use of the App is tracked through an anonymous user identifier.</p>
+        </div>
+
+        <div class="section">
+            <h2>Acceptable Use</h2>
+            <p>You agree not to:</p>
+            <ul>
+                <li>Use the App for any illegal or unauthorized purpose</li>
+                <li>Attempt to gain unauthorized access to the App or its systems</li>
+                <li>Interfere with or disrupt the App's functionality</li>
+                <li>Use automated systems to access the App without permission</li>
+                <li>Impersonate any person or entity</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Loyalty Cards and Stamps</h2>
+            <ul>
+                <li>Stamps and rewards are managed by individual restaurant owners</li>
+                <li>RiMi is not responsible for the validity or redemption of stamps or rewards</li>
+                <li>Restaurant owners are solely responsible for honoring their loyalty card programs</li>
+                <li>RiMi does not guarantee the availability or continuation of any loyalty card program</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Intellectual Property</h2>
+            <p>The RiMi app, including its design, features, and functionality, is the property of RiMi and is protected by copyright and other intellectual property laws.</p>
+        </div>
+
+        <div class="section">
+            <h2>Limitation of Liability</h2>
+            <p>RiMi is provided "as is" without warranties of any kind. We are not liable for any damages arising from your use of the App, including but not limited to loss of data, stamps, or rewards.</p>
+        </div>
+
+        <div class="section">
+            <h2>Modifications to Terms</h2>
+            <p>We reserve the right to modify these Terms of Use at any time. Continued use of the App after changes constitutes acceptance of the modified terms.</p>
+        </div>
+
+        <div class="section">
+            <h2>Termination</h2>
+            <p>We reserve the right to terminate or suspend your access to the App at any time, with or without cause or notice, for any reason.</p>
+        </div>
+
+        <div class="section">
+            <h2>Contact Us</h2>
+            <p>If you have any questions about these Terms of Use, please contact us at <a href="mailto:rimi.supp@gmail.com" class="email-link">rimi.supp@gmail.com</a>.</p>
+        </div>
+
+        <div class="nav-container">
+            <a href="privacy-policy.html" class="nav-link">Privacy Policy</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', { 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric' 
+        });
+    </script>
+</body>
+</html>
+

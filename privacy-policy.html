@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - RiMi</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+            color: #ffffff;
+            line-height: 1.7;
+            padding: 20px;
+            min-height: 100vh;
+            position: relative;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at 20% 50%, rgba(255, 107, 53, 0.03) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 80%, rgba(255, 204, 0, 0.03) 0%, transparent 50%);
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 0 auto;
+            padding: 50px 30px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+            padding-bottom: 30px;
+            border-bottom: 1px solid rgba(255, 107, 53, 0.2);
+        }
+
+        h1 {
+            background: linear-gradient(135deg, #ff6b35, #f7931e, #ffcc00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: clamp(2rem, 5vw, 2.8rem);
+            margin-bottom: 10px;
+            font-weight: 700;
+            letter-spacing: -0.02em;
+        }
+
+        .page-title {
+            background: linear-gradient(135deg, #ff6b35, #f7931e, #ffcc00);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            font-weight: 600;
+        }
+
+        h2 {
+            color: #ffffff;
+            font-size: clamp(1.3rem, 3vw, 1.6rem);
+            margin-top: 40px;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 2px solid rgba(255, 107, 53, 0.4);
+            font-weight: 600;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: -2px;
+            left: 0;
+            width: 60px;
+            height: 2px;
+            background: linear-gradient(90deg, #ff6b35, #f7931e);
+        }
+
+        h3 {
+            color: #ffffff;
+            font-size: clamp(1.1rem, 2.5vw, 1.3rem);
+            margin-top: 25px;
+            margin-bottom: 12px;
+            font-weight: 600;
+            color: rgba(255, 255, 255, 0.95);
+        }
+
+        p {
+            margin-bottom: 18px;
+            color: rgba(224, 224, 224, 0.9);
+            font-size: clamp(0.95rem, 2vw, 1.05rem);
+        }
+
+        ul {
+            margin-left: 24px;
+            margin-bottom: 20px;
+            color: rgba(224, 224, 224, 0.9);
+        }
+
+        li {
+            margin-bottom: 12px;
+            line-height: 1.8;
+            position: relative;
+            padding-left: 8px;
+        }
+
+        li::marker {
+            color: #ff6b35;
+        }
+
+        strong {
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .last-updated {
+            text-align: center;
+            color: rgba(136, 136, 136, 0.8);
+            font-size: 0.9rem;
+            margin-bottom: 40px;
+            padding: 12px 20px;
+            background: rgba(255, 107, 53, 0.1);
+            border-radius: 8px;
+            display: inline-block;
+            border: 1px solid rgba(255, 107, 53, 0.2);
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.02);
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+            border: 1px solid rgba(255, 107, 53, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .section:hover {
+            background: rgba(255, 255, 255, 0.03);
+            border-color: rgba(255, 107, 53, 0.2);
+            transform: translateY(-2px);
+        }
+
+        .nav-link {
+            display: inline-block;
+            margin-top: 50px;
+            padding: 14px 28px;
+            background: linear-gradient(135deg, #ff6b35, #f7931e);
+            color: #ffffff;
+            text-decoration: none;
+            border-radius: 12px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 107, 53, 0.2);
+        }
+
+        .nav-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(255, 107, 53, 0.3);
+            background: linear-gradient(135deg, #ff7b45, #ff9d2e);
+        }
+
+        .nav-container {
+            text-align: center;
+        }
+
+        .email-link {
+            color: #ff6b35;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.2s ease;
+        }
+
+        .email-link:hover {
+            color: #ff7b45;
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            .section {
+                padding: 20px;
+            }
+
+            ul {
+                margin-left: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>RiMi</h1>
+            <div class="page-title">Privacy Policy</div>
+        </div>
+        
+        <p class="last-updated">Last Updated: <span id="date"></span></p>
+
+        <div class="section">
+            <h2>Introduction</h2>
+            <p>This Privacy Policy describes how RiMi ("we", "our", or "us") collects, uses, and protects information when you use our loyalty stamp collecting application.</p>
+        </div>
+
+        <div class="section">
+            <h2>Information We Collect</h2>
+            
+            <h3>For Customers</h3>
+            <p>When you use RiMi as a customer, we collect the following anonymous information:</p>
+            <ul>
+                <li><strong>Anonymous User ID:</strong> A unique identifier that cannot be used to identify you personally</li>
+                <li><strong>Stamp Counts:</strong> The number of stamps you have collected on each loyalty card</li>
+                <li><strong>Redeem Counts:</strong> The number of times you have redeemed rewards</li>
+                <li><strong>Stamp and Redeem History:</strong> Records of when stamps were added and rewards were redeemed</li>
+                <li><strong>Operating System:</strong> The operating system of your device (e.g., iOS, Android)</li>
+            </ul>
+            <p>All customer data is collected and used solely for app functionality and statistical purposes.</p>
+
+            <h3>For Restaurant Owners</h3>
+            <p>When you use RiMi as a restaurant owner, we collect the following information:</p>
+            <ul>
+                <li><strong>Email Address:</strong> Used for account creation and login purposes</li>
+                <li><strong>Hashed Password:</strong> Your password is securely hashed and stored for account authentication</li>
+                <li><strong>Restaurant Name:</strong> Used for app functionality and display purposes</li>
+                <li><strong>Restaurant Logo:</strong> Used for app functionality and visual display</li>
+                <li><strong>Card Names:</strong> The names of loyalty cards you create, used for app functionality</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>How We Use Your Information</h2>
+            <p>We use the information we collect to:</p>
+            <ul>
+                <li>Provide and maintain the app's core functionality</li>
+                <li>Enable stamp collection and redemption features</li>
+                <li>Display loyalty cards and track progress</li>
+                <li>Generate statistical insights</li>
+                <li>Authenticate restaurant owner accounts</li>
+            </ul>
+        </div>
+
+        <div class="section">
+            <h2>Data Security</h2>
+            <p>We implement appropriate security measures to protect your information. Passwords are hashed using industry-standard methods and are never stored in plain text.</p>
+        </div>
+
+        <div class="section">
+            <h2>Data Sharing</h2>
+            <p>We do not sell, trade, or share your information with third parties. All data is used exclusively for the operation of the RiMi app.</p>
+        </div>
+
+        <div class="section">
+            <h2>Your Rights</h2>
+            <p>You have the right to access, modify, or delete your information at any time through the app settings or by contacting us.</p>
+        </div>
+
+        <div class="section">
+            <h2>Contact Us</h2>
+            <p>If you have any questions about this Privacy Policy, please contact us at <a href="mailto:rimi.supp@gmail.com" class="email-link">rimi.supp@gmail.com</a>.</p>
+        </div>
+
+        <div class="nav-container">
+            <a href="terms-of-use.html" class="nav-link">Terms of Use</a>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('date').textContent = new Date().toLocaleDateString('en-US', { 
+            year: 'numeric', 
+            month: 'long', 
+            day: 'numeric' 
+        });
+    </script>
+</body>
+</html>
+
